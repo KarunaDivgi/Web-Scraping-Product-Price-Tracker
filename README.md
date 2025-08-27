@@ -1,4 +1,4 @@
-#  Product Price Drop Alert System for E-commerce
+#  Web Scraping Product Price Tracker
 
 A smart system that checks product prices on Amazon Flipkart etc and sends email alerts when the price drops below your target — built using Python, Flask, and BeautifulSoup.
 
